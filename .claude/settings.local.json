@@ -1,0 +1,11 @@
+{
+  "model": "claude-sonnet-4",
+  "description": "Mirror v2 — personal life-tracking wiki agent. Auto-loads CLAUDE.md.",
+  "skills_dir": ".claude/skills",
+  "tools": {
+    "read": true,
+    "write": true,
+    "edit": true,
+    "grep": true
+  }
+}

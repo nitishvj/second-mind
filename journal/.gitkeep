@@ -1,0 +1,4 @@
+# Journal — raw, unstructured entries.
+#
+# This folder is reference-only. The agent does NOT read journal files by default.
+# Drop free-form thoughts here if you want. The wiki (in ../wiki) is the working memory.

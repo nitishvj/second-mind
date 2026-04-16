@@ -1,0 +1,56 @@
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local secrets / env
+.env
+.env.local
+*.secret
+*.key
+
+# Encrypted bundles (if using git-crypt or similar)
+*.encrypted.bundle
+
+# Agent caches
+.claude/cache/
+.cache/
+
+# OS + editor
+Thumbs.db
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# Personal runtime content (this repo is a TEMPLATE published publicly).
+# Everything below is user-generated data that must never be pushed upstream.
+# Directory structure is preserved via .gitkeep files which ARE tracked.
+# ---------------------------------------------------------------------------
+
+# Raw journal dumps
+journal/*
+!journal/.gitkeep
+
+# Archived personal history
+archive/daily-log/*
+!archive/daily-log/.gitkeep
+archive/commitments/*
+!archive/commitments/.gitkeep
+archive/patterns/*
+!archive/patterns/.gitkeep
+
+# User-defined life-area modules (created by domain-add skill)
+wiki/domains/*
+!wiki/domains/.gitkeep
+
+# Agent runtime bookkeeping (mutates every turn / per user-approved change)
+.meta/STATE.md
+.meta/CHANGELOG.md
+
+# NOTE: wiki/PROFILE.md, PREFERENCES.md, DAILY-LOG.md, COMMITMENTS.md,
+# PATTERNS.md, LIFE-AREAS.md are tracked as TEMPLATES (with {{placeholders}}).
+# When YOU start using this repo for real, do ONE of the following:
+#   (a) Clone to a separate private location and work there (recommended), OR
+#   (b) Run: git update-index --skip-worktree wiki/PROFILE.md wiki/PREFERENCES.md \
+#            wiki/DAILY-LOG.md wiki/COMMITMENTS.md wiki/PATTERNS.md wiki/LIFE-AREAS.md
+#       to stop git from tracking local edits to those files in this clone.
