@@ -1,8 +1,21 @@
-# Mirror v2
+# Second Mind
 
-A personal life-tracking system built on the "LLM wiki" concept. You dump raw thoughts;
-the agent structures them into markdown files, flags recurring behavioral patterns, holds
-you accountable to commitments, and auto-maintains itself.
+**Sees what you can't, says what you won't.**
+
+Second Mind is a personal thinking partner that lives in plain markdown files on your
+own machine. You talk to it the way you'd talk to yourself at 11pm — messy, half-formed,
+honest. It turns that raw input into a structured picture of your life: what you
+actually did, what you said you'd do, the patterns that keep showing up, the
+commitments that are moving and the ones that aren't.
+
+It has perfect memory and no agenda. It doesn't flatter you, doesn't diagnose you,
+doesn't sell you a framework. Its only job is to reflect you back more clearly than
+you can see yourself in the moment — and, if you want, to help you decide what to do
+next. You choose how it talks to you: a quiet **Mirror**, a steady **Guide**, a direct
+**Coach**, or a warm **Companion**. You can change your mind anytime.
+
+Your data stays yours. Everything is markdown. Nothing is hidden. If you walk away,
+you walk away with every file.
 
 See `MIRROR-V2-SPEC.md` for the full build specification.
 
